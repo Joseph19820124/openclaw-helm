@@ -2,5 +2,5 @@ apiVersion: v2
 name: openclaw-helm
 description: OpenClaw AI Agent (custom chart without chromium)
 type: application
-version: 1.3.107
-appVersion: "2026.12.18"
+version: 1.3.108
+appVersion: "2026.12.19"
